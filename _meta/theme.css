@@ -1,0 +1,23 @@
+/* @theme hamclass
+ * Shared Marp theme for the Technician course.
+ * Enable with:  marp --theme _meta/theme.css deck.md
+ * (Decks also work with built-in themes if this file isn't passed.)
+ */
+
+/* @theme hamclass */
+@import 'default';
+
+section {
+  font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 26px;
+  padding: 60px;
+}
+section.lead h1 { font-size: 2.1em; }
+h1 { color: #12507a; border-bottom: 3px solid #f0a500; padding-bottom: .2em; }
+h2 { color: #12507a; }
+strong { color: #b23a00; }
+code { background: #eef3f7; padding: 0 .3em; border-radius: 4px; }
+blockquote { border-left: 5px solid #f0a500; color: #444; }
+table { font-size: .9em; }
+section.eli5 { background: #fffdf5; }
+section.eli5 h1 { color: #b23a00; border-color: #12507a; }
